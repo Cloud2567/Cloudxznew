@@ -1,0 +1,30 @@
+<html>
+<apps.html>
+<head>
+    <title>Multi-App Downloader</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #222; color: #fff; text-align: center; padding: 50px; }
+        .btn { display: inline-block; padding: 15px 25px; margin: 10px; background: #ff6600; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Meine Apps</h1>
+    <p>Klicke auf die Apps, um den Download nacheinander zu starten:</p>
+    
+    <!-- Tausche die Links gegen deine echten APK-Links aus -->
+    <a href="https://download.ottrun.com/downloads531437/Spectre-7.0v907.apk" class="btn">xciptv spectre herunterladen</a><br>
+    <a href="https://pub-da7a734dcc5649388b83d515f2c87182.r2.dev/SportzX_2.5v.apk" class="btn">sportzx herunterladen</a><br>
+    <a href="http://vp1.uk/LCVCM" class="btn">tivimate herunterladen</a><br>
+    <a href="https://github.com/recloudstream/cloudstream/releases/download/v4.7.0/4.7.0.apk" class="btn">Coudstream herunterladen</a>
+
+    <script>
+        // Optionaler Code, um alle Downloads mit einem Klick zu triggern
+        function downloadAll() {
+            var links = document.querySelectorAll('.btn');
+            links.forEach(function(link) {
+                window.open(link.href, '_blank');
+            });
+        }
+    </script>
+</body>
+</html>
